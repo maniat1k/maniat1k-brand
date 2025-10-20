@@ -1,0 +1,18 @@
+# Ignore branding backups and temp files
+*.zip
+*.psd
+*.ai
+*.tmp
+*.bak
+Thumbs.db
+*.log
+
+Portfolio/pagina/
+youtube/
+*.mp3
+*.wav
+*.mp4
+youtube/
+*.mp3
+*.wav
+*.mp4
